@@ -78,14 +78,17 @@ LABEL org.opencontainers.image.title="NetBox" \
 
 ENV HOME=/config
 
-RUN pkg update && pkg install -y ${PACKAGES} && \
-    pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+RUN pkg-slim enable && \
+    pkg update && \
+    pkg install -y ${PACKAGES} && \
+    pkg clean -ay && \
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
-COPY --from=builder /app /app
+COPY --from=builder --chown=bsd:bsd /app /app
 COPY root/ /
 
 RUN mkdir -p /config && \
-    chown -R bsd:bsd /config /app && \
+    chown -R bsd:bsd /config /app/netbox/netbox/configuration.py /app/netbox/netbox/wsgi_warm.py && \
     chmod +x /daemonless/libexec/* /daemonless/init.d/* /healthz
 
 # --- Expose (Injected by Generator) ---
