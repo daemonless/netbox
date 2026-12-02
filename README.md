@@ -18,20 +18,10 @@ Network source of truth (IPAM/DCIM), built from the upstream NetBox release.
 | **Source** | [https://github.com/netbox-community/netbox](https://github.com/netbox-community/netbox) |
 | **Website** | [https://netboxlabs.com/oss/netbox/](https://netboxlabs.com/oss/netbox/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
-## Parts
-
-| Service | Image | Role | |
-|---|---|---|---|
-| **netbox** | `ghcr.io/daemonless/netbox:latest` |  | [docs](https://github.com/daemonless/netbox) |
-| **postgres** | `ghcr.io/daemonless/postgres:18` |  | [docs](https://github.com/daemonless/postgres) |
-| **redis** | `ghcr.io/daemonless/redis:latest` |  | [docs](https://github.com/daemonless/redis) |
+Needs PostgreSQL 15+ and Redis. Migrations run automatically at start.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -207,7 +197,23 @@ Save the files above, then run `appjail-director up`.
 > Exposing ports in AppJail means that your service can be reached from remote hosts. If that is not your intention, do not expose the ports and communicate with the service using the jail's IPv4 address or hostname assigned by the virtual network.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
+
+### Fjord
+
+Install and manage **NetBox** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install netbox
+```
 Open `http://<server>:8080` from another machine (the server's own browser can't use a published port).
+
+## Parts
+
+| Service | Image | Role | |
+|---|---|---|---|
+| **netbox** | `ghcr.io/daemonless/netbox:latest` |  | [docs](https://github.com/daemonless/netbox) |
+| **postgres** | `ghcr.io/daemonless/postgres:18` |  | [docs](https://github.com/daemonless/postgres) |
+| **redis** | `ghcr.io/daemonless/redis:latest` |  | [docs](https://github.com/daemonless/redis) |
 
 ## Parameters
 
@@ -246,7 +252,10 @@ Open `http://<server>:8080` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `8080` | TCP | Web UI |
 
-Needs PostgreSQL 15+ and Redis. Migrations run automatically at start.
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

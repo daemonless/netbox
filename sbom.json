@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-25T00:22:19Z",
+  "generated": "2026-12-02T14:51:55Z",
   "image": "netbox",
   "tags": {
     "latest": {
       "app_version": "4.7.6",
       "arch": "amd64",
-      "generated": "2026-11-25T00:21:07Z",
+      "generated": "2026-12-02T14:50:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -338,6 +345,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
               "Libpng"
             ],
             "name": "png",
@@ -348,7 +362,7 @@
               "PostgreSQL"
             ],
             "name": "postgresql18-client",
-            "version": "18.6"
+            "version": "18.7"
           },
           {
             "licenses": [
@@ -487,7 +501,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.2"
+            "version": "51.0.0"
           },
           {
             "name": "defusedxml",
@@ -593,11 +607,6 @@
             "name": "drf-spectacular-sidecar",
             "purl": "",
             "version": "2026.10.1"
-          },
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
           },
           {
             "name": "feedparser",
@@ -976,15 +985,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 51,
+        "freebsd": 53,
         "go": 0,
         "java": 0,
         "node": 2,
         "php": 0,
-        "python": 116,
+        "python": 115,
         "ruby": 0,
         "rust": 0,
-        "total": 169
+        "total": 170
       }
     }
   }
