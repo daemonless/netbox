@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T14:51:55Z",
+  "generated": "2026-12-09T16:07:13Z",
   "image": "netbox",
   "tags": {
     "latest": {
-      "app_version": "4.7.6",
+      "app_version": "4.7.7",
       "arch": "amd64",
-      "generated": "2026-12-02T14:50:34Z",
+      "generated": "2026-12-09T16:05:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -182,7 +182,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -245,7 +245,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "licenses": [
@@ -274,7 +274,7 @@
               "GPLv2+"
             ],
             "name": "freetype2",
-            "version": "2.14.3"
+            "version": "2.14.3_1"
           },
           {
             "licenses": [
@@ -282,7 +282,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -298,21 +298,21 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.1.4.1"
+            "version": "3.2.1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
@@ -320,7 +320,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
@@ -334,7 +334,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -355,7 +355,7 @@
               "Libpng"
             ],
             "name": "png",
-            "version": "1.6.58"
+            "version": "1.6.58_1"
           },
           {
             "licenses": [
@@ -369,14 +369,14 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -384,7 +384,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -411,7 +411,7 @@
           {
             "name": "Django",
             "purl": "",
-            "version": "6.1.3"
+            "version": "6.1.4"
           },
           {
             "name": "Jinja2",
@@ -421,7 +421,7 @@
           {
             "name": "Markdown",
             "purl": "",
-            "version": "3.11.3"
+            "version": "3.11.4"
           },
           {
             "name": "MarkupSafe",
@@ -501,7 +501,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "51.0.0"
+            "version": "51.0.1"
           },
           {
             "name": "defusedxml",
@@ -526,7 +526,7 @@
           {
             "name": "django-debug-toolbar",
             "purl": "",
-            "version": "8.0.0"
+            "version": "9.0.0"
           },
           {
             "name": "django-filter",
@@ -626,7 +626,7 @@
           {
             "name": "granian",
             "purl": "",
-            "version": "2.8.9"
+            "version": "2.8.10"
           },
           {
             "name": "graphql-core",
@@ -656,7 +656,7 @@
           {
             "name": "inflection",
             "purl": "",
-            "version": "0.5.1"
+            "version": "0.6.1"
           },
           {
             "name": "jaraco.context",
@@ -791,7 +791,7 @@
           {
             "name": "psycopg-pool",
             "purl": "",
-            "version": "3.3.3"
+            "version": "3.3.4"
           },
           {
             "name": "pycparser",
@@ -831,7 +831,7 @@
           {
             "name": "redis",
             "purl": "",
-            "version": "8.1.0"
+            "version": "8.2.0"
           },
           {
             "name": "referencing",
@@ -951,7 +951,7 @@
           {
             "name": "uvloop",
             "purl": "",
-            "version": "0.23.0"
+            "version": "0.24.0"
           },
           {
             "name": "watchdog",
