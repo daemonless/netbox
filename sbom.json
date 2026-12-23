@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-09T16:07:13Z",
+  "generated": "2026-12-23T11:47:29Z",
   "image": "netbox",
   "tags": {
     "latest": {
-      "app_version": "4.7.7",
+      "app_version": "4.7.8",
       "arch": "amd64",
-      "generated": "2026-12-09T16:05:58Z",
+      "generated": "2026-12-23T11:46:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -436,17 +436,17 @@
           {
             "name": "PyYAML",
             "purl": "",
-            "version": "6.0.4"
+            "version": "6.0.5"
           },
           {
             "name": "Pygments",
             "purl": "",
-            "version": "2.21.0"
+            "version": "2.21.1"
           },
           {
             "name": "asgiref",
             "purl": "",
-            "version": "3.13.0"
+            "version": "3.14.0"
           },
           {
             "name": "attrs",
@@ -491,7 +491,7 @@
           {
             "name": "croniter",
             "purl": "",
-            "version": "7.0.0"
+            "version": "8.0.1"
           },
           {
             "name": "cross-web",
@@ -616,7 +616,7 @@
           {
             "name": "feedparser-sgmllib",
             "purl": "",
-            "version": "2.1.0"
+            "version": "2.2.0"
           },
           {
             "name": "ghp-import",
@@ -636,7 +636,7 @@
           {
             "name": "griffelib",
             "purl": "",
-            "version": "2.4.1"
+            "version": "2.5.0"
           },
           {
             "name": "gunicorn",
@@ -686,7 +686,7 @@
           {
             "name": "markdown-it-py",
             "purl": "",
-            "version": "4.3.0"
+            "version": "4.4.0"
           },
           {
             "name": "mdurl",
@@ -721,7 +721,7 @@
           {
             "name": "mkdocstrings-python",
             "purl": "",
-            "version": "2.0.11"
+            "version": "2.0.12"
           },
           {
             "name": "more-itertools",
@@ -766,7 +766,7 @@
           {
             "name": "pip",
             "purl": "",
-            "version": "26.3"
+            "version": "26.3.1"
           },
           {
             "name": "platformdirs",
@@ -776,17 +776,17 @@
           {
             "name": "prometheus_client",
             "purl": "",
-            "version": "0.26.0"
+            "version": "0.27.0"
           },
           {
             "name": "psycopg",
             "purl": "",
-            "version": "3.3.9"
+            "version": "3.3.10"
           },
           {
             "name": "psycopg-c",
             "purl": "",
-            "version": "3.3.9"
+            "version": "3.3.10"
           },
           {
             "name": "psycopg-pool",
@@ -831,7 +831,7 @@
           {
             "name": "redis",
             "purl": "",
-            "version": "8.2.0"
+            "version": "8.2.1"
           },
           {
             "name": "referencing",
@@ -896,12 +896,12 @@
           {
             "name": "strawberry-graphql",
             "purl": "",
-            "version": "0.341.2"
+            "version": "0.348.0"
           },
           {
             "name": "strawberry-graphql-django",
             "purl": "",
-            "version": "0.96.3"
+            "version": "0.99.4"
           },
           {
             "name": "svgwrite",
@@ -966,12 +966,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.3"
+            "version": "0.1.7"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.43"
+            "version": "0.0.46"
           },
           {
             "name": "zipp",
