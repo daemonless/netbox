@@ -9,6 +9,9 @@ x-daemonless:
   web_url: "https://netboxlabs.com/oss/netbox/"
   user: "bsd"
   upstream_binary: true
+  login:
+    user: "${SUPERUSER_NAME:-admin}"
+    password: "${SUPERUSER_PASSWORD}"
   notes: "Needs PostgreSQL 15+ and Redis. Migrations run automatically at start."
 
   networking:
