@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION="15.1"
+ARG BASE_VERSION="15"
 ARG VERSION=""
 ARG UPSTREAM_URL="https://api.github.com/repos/netbox-community/netbox/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
@@ -28,7 +28,8 @@ RUN pkg update && pkg install -y \
 
 ENV CFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"
 
-RUN NB_TAG=${VERSION:-$(fetch -qo - "${UPSTREAM_URL}" | jq -r "${UPSTREAM_JQ}")} && \
+RUN --mount=type=secret,id=github_token \
+    NB_TAG=${VERSION:-$(daemonless fetch --jq "${UPSTREAM_JQ}" "${UPSTREAM_URL}")} && \
     fetch -qo /tmp/netbox.tar.gz \
       "https://github.com/netbox-community/netbox/archive/refs/tags/${NB_TAG}.tar.gz" && \
     mkdir -p /app && \
@@ -69,7 +70,7 @@ LABEL org.opencontainers.image.title="NetBox" \
       org.opencontainers.image.url="https://netboxlabs.com/oss/netbox/" \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.licenses="Apache-2.0" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Networking" \
       io.daemonless.port="8080" \
       io.daemonless.volumes="/config" \
       io.daemonless.packages="${PACKAGES}" \

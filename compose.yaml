@@ -2,7 +2,7 @@ name: netbox
 
 x-daemonless:
   title: "NetBox"
-  category: "Utilities"
+  category: "Networking"
   icon: ":material-apps:"  # https://pictogrammers.com/library/mdi/ (material-) or https://simpleicons.org/ (simple-)
   description: "Network source of truth (IPAM/DCIM), built from the upstream NetBox release."
   upstream_url: "https://github.com/netbox-community/netbox"
